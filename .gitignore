@@ -1,0 +1,42 @@
+# Local datasets and ZIP archives at any depth
+[Dd][Aa][Tt][Aa]/
+*.[Zz][Ii][Pp]
+
+# Local notebooks excluded from publication
+/New folder/ans.ipynb
+/New folder/Untitled2.ipynb
+
+# Jupyter and IPython
+.ipynb_checkpoints/
+.ipython/
+profile_default/
+
+# Python caches, builds and virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+build/
+dist/
+*.egg-info/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Editors, logs and OS metadata
+.idea/
+.vscode/
+*.log
+*.swp
+*~
+.DS_Store
+[Dd]esktop.ini
+Thumbs.db
